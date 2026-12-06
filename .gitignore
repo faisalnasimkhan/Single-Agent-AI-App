@@ -1,2 +1,4 @@
 .env
 rsearch/.env
+langchain-venv/
+.vscode/
